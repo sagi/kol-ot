@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="קול-אות · Kol-Ot">
+  <style>
+    .k-ink { stroke: #191817; }
+    .k-acc { fill: #c23b0a; }
+    .k-arc { stroke: #c23b0a; }
+    @media (prefers-color-scheme: dark) {
+      .k-ink { stroke: #f1eee8; }
+      .k-acc { fill: #ff6e50; }
+      .k-arc { stroke: #ff6e50; }
+    }
+  </style>
+  <path class="k-ink" d="M 20 25 H 68 A 31 31 0 0 1 68 87 H 50" fill="none" stroke-width="13.5" stroke-linecap="butt"/>
+  <path class="k-ink" d="M 27 49 V 104" fill="none" stroke-width="13.5" stroke-linecap="butt"/>
+  <circle class="k-acc" cx="60" cy="56" r="7.2"/>
+  <path class="k-arc" d="M 70.77 42.21 A 17.50 17.50 0 0 1 70.77 69.79" fill="none" stroke-width="6.5" stroke-linecap="round"/>
+</svg>

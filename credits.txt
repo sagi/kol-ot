@@ -1,0 +1,26 @@
+Kol-Ot Sans (קול-אות סאנס): Credits & Licenses
+================================================
+
+Kol-Ot Sans is a free, open-source variable color font and Chrome extension
+for Modern Israeli Hebrew (kol-ot.org).
+
+1. Base Typefaces: Heebo & Frank Ruhl Libre
+   - Heebo (Kol-Ot Sans Regular & Bold): Designed by Oded Ezer, mastered by Meir Sadan
+     (based on Roboto by Christian Robertson). Copyright 2015 The Heebo Project Authors.
+   - Frank Ruhl Libre (Kol-Ot Serif): Designed by Yanek Iontef, mastered by Meir Sadan.
+     Copyright 2016 The Frank Ruhl Libre Project Authors.
+   Both licensed under the SIL Open Font License, Version 1.1 (see OFL.txt).
+
+2. Pronunciation, Stress & Diacritization Data: Phonikud / Dicta
+   - Phonikud (phonikud-data, knesset_nikud_v6), MIT License
+     https://huggingface.co/datasets/Phonikud/phonikud-data
+     https://github.com/thewh1teagle/phonikud
+   - Diacritization originally produced with Dicta (Israel Center for Text Analysis)
+     https://dicta.org.il
+   - Raw corpus: IsraParlTweet (guymorlan/IsraParlTweet), CC-BY-4.0.
+
+3. Inspiration
+   Say Sans by Adam Miribyan (https://adam.am/saysans/) and the thoughtful
+   community discussion on Hacker News (#51028540).
+
+Kol-Ot Sans is distributed under the SIL Open Font License 1.1 (OFL.txt).
