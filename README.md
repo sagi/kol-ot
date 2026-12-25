@@ -6,7 +6,7 @@
 
 **See how Hebrew sounds. · לראות איך עברית נשמעת.**
 
-Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension** — inspired by [Say Sans](https://adam.am/saysans/) by Adam Morse. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text — using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
+Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension** — inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text — using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
 
 Live demo & downloads: **https://kol-ot.org/** ([English](https://kol-ot.org/en/))
 
@@ -106,6 +106,6 @@ Contact **`hello@kol-ot.org`** for commercial licensing, SDK access, and custom 
 - **Community Font Binaries (`KolOtSans`, `KolOtSerif`):** Licensed under the [SIL Open Font License 1.1](OFL.txt) with Reserved Font Names **`Kol-Ot`** and **`קול-אות`**, as derived from **Heebo** (Oded Ezer / Google Fonts, SIL OFL 1.1) and **Frank Ruhl Libre** (Yanek Iontef / Google Fonts, SIL OFL 1.1).
 - **Kol-Ot Engine, Extension, Brand & Commercial Licensing:** The OpenType compiler engine, curated homograph context rules, Chrome/Firefox extension source, website, and `Kol-Ot` brand/logo are **All Rights Reserved** (extension is free for personal use; commercial redistribution, institutional deployment, and custom brand-font builds require a license from `hello@kol-ot.org`).
 - **Hebrew Vocalization Data:** Derived from **Phonikud** (MIT License).
-- **Inspiration:** Inspired by [Say Sans](https://adam.am/saysans/) by Adam Morse.
+- **Inspiration:** Inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan.
 - **Author:** Made with ♥ in Tel Aviv by [Sagi Kedmi](https://sagi.io/).
 - See [`credits.txt`](credits.txt) for full attribution details.
