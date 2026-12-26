@@ -10,7 +10,7 @@ Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font fam
 
 Live demo & downloads: **https://kol-ot.org/** ([English](https://kol-ot.org/en/)) · Updates on X: **[@SagiKedmi](https://x.com/SagiKedmi)**
 
-https://github.com/user-attachments/assets/56134ce9-d985-4487-9ae2-45362de3ef01
+https://github.com/user-attachments/assets/551fb1d5-9387-47f6-87c8-58520c105dc5
 
 ---
 
