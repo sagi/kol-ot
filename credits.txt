@@ -1,7 +1,7 @@
 Kol-Ot (קול-אות): Credits, Open-Source Licenses & Legal Notices
 ================================================================
 
-Kol-Ot (kol-ot.org) is created by Sagi Kedmi (https://sagi.io/).
+Kol-Ot (kol-ot.org) is created by Sagi Kedmi (https://x.com/SagiKedmi).
 
 1. Community Font Binaries: SIL Open Font License 1.1 (see OFL.txt)
    - Kol-Ot Sans (derived from Heebo):
@@ -17,7 +17,7 @@ Kol-Ot (kol-ot.org) is created by Sagi Kedmi (https://sagi.io/).
    Version 1.1 (see OFL.txt).
 
 2. Pronunciation, Stress & Diacritization Data: Phonikud / Dicta / IsraParlTweet
-   - Phonikud (phonikud-data, knesset_nikud_v6) — MIT License
+   - Phonikud (phonikud-data, knesset_nikud_v6), MIT License
      https://huggingface.co/datasets/Phonikud/phonikud-data
      https://github.com/thewh1teagle/phonikud
    - Diacritization originally produced with Dicta (Israel Center for Text Analysis):

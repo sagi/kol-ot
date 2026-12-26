@@ -13,8 +13,8 @@ labels: lexicon
 - **Expected (nikud or transliteration):**
 
 ### Context-dependent homograph? / האם תלוי הקשר?
-- [ ] No — always pronounced this way
-- [ ] Yes — depends on neighboring words (explain briefly)
+- [ ] No (always pronounced this way)
+- [ ] Yes (depends on neighboring words, explain briefly)
 
 ### Font & environment (optional)
 - Font: Kol-Ot Sans / Kol-Ot Serif

@@ -1,0 +1,44 @@
+name: "Report Hebrew vocalization error / דיווח על טעות בניקוד"
+description: "Report a Hebrew word or context phrase that Kol-Ot vocalized incorrectly"
+title: "[Word] "
+labels: ["vocalization", "lexicon"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Kol-Ot! Every reported word helps push our offline Hebrew lexicon closer to 100%.
+        תודה שעוזרים לשפר את קול-אות! כל מילה מדווחת משפרת את המילון האופלייני לכולם.
+
+  - type: input
+    id: word
+    attributes:
+      label: "Word or phrase / המילה או המשפט"
+      description: "Paste the exact plain Hebrew word or short sentence (without nikud)"
+      placeholder: "לדוגמה: הוא מקדש מצרי עתיק"
+    validations:
+      required: true
+
+  - type: input
+    id: expected
+    attributes:
+      label: "Expected pronunciation / ההגייה הנכונה"
+      description: "Write with nikud, Latin transliteration, or explain the wrong vowel / dagesh / stress"
+      placeholder: "לדוגמה: מִקְדָּשׁ (חיריק מתחת ל-מ׳, לא צירה) / mikdash"
+    validations:
+      required: true
+
+  - type: input
+    id: observed
+    attributes:
+      label: "What Kol-Ot showed (optional) / מה הופיע בפועל (אופציונלי)"
+      placeholder: "לדוגמה: צירה מתחת ל-מ׳"
+    validations:
+      required: false
+
+  - type: input
+    id: source
+    attributes:
+      label: "Where you saw it (optional) / איפה זה הופיע (אופציונלי)"
+      placeholder: "kol-ot.org playground / Wikipedia / Ynet / X"
+    validations:
+      required: false

@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="logo.svg" width="76" height="76" alt="Kol-Ot (קול-אות) logo">
+  <img src="logo.svg" width="88" height="88" alt="Kol-Ot (קול-אות) logo">
 </p>
 
 # Kol-Ot (קול-אות)
 
 **See how Hebrew sounds. · לראות איך עברית נשמעת.**
 
-Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension** — inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text — using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
+Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension**, inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text, using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
 
-Live demo & downloads: **https://kol-ot.org/** ([English](https://kol-ot.org/en/))
+Live demo & downloads: **https://kol-ot.org/** ([English](https://kol-ot.org/en/)) · Updates on X: **[@SagiKedmi](https://x.com/SagiKedmi)**
 
 ---
 
@@ -23,7 +23,7 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
 | Held-out unseen token coverage | **98.9%** |
 | Per-letter vowel accuracy | **98.8%** |
 | Horizontal layout shift (`HELP` 0 → 100) | **0 UPM / 0 px** across Sans and Book Serif |
-| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **457 KB** (`KolOtSans.woff2`), **492 KB** (`KolOtSerif.woff2`) |
+| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **481 KB** (`KolOtSans.woff2`), **492 KB** (`KolOtSerif.woff2`) |
 
 ---
 
@@ -31,9 +31,9 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
 
 - **Webfonts (`fonts/`):** Ready-to-serve dual-axis WOFF2 files right in this repository (`fonts/KolOtSans.woff2`, `fonts/KolOtSerif.woff2`).
 - **Desktop, Kindle/Kobo & Browser Extensions ([GitHub Releases](https://github.com/sagi/kol-ot/releases)):**
-  - `KolOtSans.zip` — Variable TTF + WOFF2 (`variable/`) plus static Regular, Medium & Bold TTFs (`static/`) for macOS, Windows, Kindle, and Kobo.
-  - `KolOtSans-Extension.zip` — Offline Chrome / Edge / Brave extension (Manifest V3, `Alt+K` toggle).
-  - `KolOtSans-Firefox.zip` — Offline Firefox 121+ add-on (Manifest V3, `Alt+K` toggle).
+  - `KolOtSans.zip`: Variable TTF + WOFF2 (`variable/`) plus static Regular, Medium & Bold TTFs (`static/`) for macOS, Windows, Kindle, and Kobo.
+  - `KolOtSans-Extension.zip`: Offline Chrome / Edge / Brave extension (Manifest V3, `Alt+K` toggle).
+  - `KolOtSans-Firefox.zip`: Offline Firefox 121+ add-on (Manifest V3, `Alt+K` toggle).
 
 ---
 
@@ -85,7 +85,7 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
 
 ## Reporting a Missing or Mispronounced Word
 
-Because Kol-Ot runs purely inside OpenType shaping tables (with no cloud API), community reports directly improve future releases! [Open a word report issue](https://github.com/sagi/kol-ot/issues/new?template=report-word.md) with:
+Because Kol-Ot runs purely inside OpenType shaping tables (with no cloud API), community reports directly improve future releases! [Open a word report issue](https://github.com/sagi/kol-ot/issues/new?template=vocalization-bug.yml) with:
 
 - **Sentence:** the exact unpointed Hebrew phrase
 - **Expected pronunciation:** how a native Israeli speaker reads it (e.g. `סַפָּר` / `sapar`)
@@ -107,5 +107,5 @@ Contact **`hello@kol-ot.org`** for commercial licensing, SDK access, and custom 
 - **Kol-Ot Engine, Extension, Brand & Commercial Licensing:** The OpenType compiler engine, curated homograph context rules, Chrome/Firefox extension source, website, and `Kol-Ot` brand/logo are **All Rights Reserved** (extension is free for personal use; commercial redistribution, institutional deployment, and custom brand-font builds require a license from `hello@kol-ot.org`).
 - **Hebrew Vocalization Data:** Derived from **Phonikud** (MIT License).
 - **Inspiration:** Inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan.
-- **Author:** Made with ♥ in Tel Aviv by [Sagi Kedmi](https://sagi.io/).
+- **Author:** Made with ♥ in Tel Aviv by [Sagi Kedmi (@SagiKedmi)](https://x.com/SagiKedmi) on X.
 - See [`credits.txt`](credits.txt) for full attribution details.
