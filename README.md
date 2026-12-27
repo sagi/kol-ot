@@ -20,12 +20,12 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
 
 | Metric | Result |
 |---|---|
-| Hebrew word forms covered | **500,000+** (48,000+ exact words + 30,000+ root stems + 3-pass GSUB prefix peeling) |
-| Context-sensitive homograph rules | **2,000+** multi-word `ChainContextSubst` rules (`ספר × 4`, `מדבר × 2`, `בירה × 2`, `את × 2`, `אוכל × 3`, `בית` constructs, gender agreement) |
-| Held-out unseen token coverage | **98.9%** |
-| Per-letter vowel accuracy | **99.0%** (96.7% full-word) |
+| Hebrew word forms covered | **900,000+** (83,000+ exact words + 52,000+ root stems + 3-pass GSUB prefix peeling) |
+| Context-sensitive homograph rules | **2,900+** multi-word `ChainContextSubst` rules (`ספר × 4`, `מדבר × 2`, `בירה × 2`, `את × 2`, `אוכל × 3`, `בית` constructs, numbers 11-19, gender agreement) |
+| Held-out unseen token coverage | **99.6%** |
+| Per-letter vowel accuracy | **99.1%** (96.9% full-word) |
 | Horizontal layout shift (`HELP` 0 → 100) | **0 UPM / 0 px** across Sans and Book Serif |
-| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **490 KB** (`KolOtSans.woff2`), **521 KB** (`KolOtSerif.woff2`) |
+| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **753 KB** (`KolOtSans.woff2`), **785 KB** (`KolOtSerif.woff2`) |
 
 ---
 
