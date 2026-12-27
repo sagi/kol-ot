@@ -6,7 +6,7 @@
 
 **See how Hebrew sounds. · לראות איך עברית נשמעת.**
 
-https://github.com/user-attachments/assets/9554c4b0-7af3-4558-b812-8a337b742241/placeholder_replaced_below
+https://github.com/user-attachments/assets/9554c4b0-7af3-45d5-8e69-e75d73ef0127
 
 Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension**, inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text, using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
 
