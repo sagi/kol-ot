@@ -32,10 +32,12 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
 ## Downloads
 
 - **Webfonts (`fonts/`):** Ready-to-serve dual-axis WOFF2 files right in this repository (`fonts/KolOtSans.woff2`, `fonts/KolOtSerif.woff2`).
-- **Desktop, Kindle/Kobo & Browser Extensions ([GitHub Releases](https://github.com/sagi/kol-ot/releases)):**
-  - `KolOtSans.zip`: Variable TTF + WOFF2 (`variable/`) plus static Regular, Medium & Bold TTFs (`static/`) for macOS, Windows, Kindle, and Kobo.
-  - `KolOtSans-Extension.zip`: Offline Chrome / Edge / Brave extension (Manifest V3, `Alt+K` toggle).
-  - `KolOtSans-Firefox.zip`: Offline Firefox 121+ add-on (Manifest V3, `Alt+K` toggle).
+- **Browser Extensions (100% offline):**
+  - **[Chrome Web Store (Live)](https://chromewebstore.google.com/detail/okpngdkhfnakkbnlnicpfjlnbfnfadbn):** One-click install for Chrome, Edge, and Brave (`Alt+K` toggle).
+  - **Desktop, Kindle/Kobo & Offline ZIPs ([GitHub Releases](https://github.com/sagi/kol-ot/releases)):**
+    - `KolOtSans.zip`: Variable TTF + WOFF2 (`variable/`) plus static Regular, Medium & Bold TTFs (`static/`) for macOS, Windows, Kindle, and Kobo.
+    - `KolOtSans-Extension.zip`: Offline Chrome / Edge / Brave extension ZIP.
+    - `KolOtSans-Firefox.zip`: Offline Firefox Desktop & Firefox for Android add-on ZIP.
 
 ---
 
