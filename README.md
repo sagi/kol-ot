@@ -14,19 +14,40 @@ Live demo & downloads: **https://kol-ot.org/** ([English](https://kol-ot.org/en/
 
 ---
 
-## Highlights & Measured Benchmarks
+## Highlights & Measured Benchmarks (v2.5.5)
 
-Verified against **25,006 strictly unseen held-out Hebrew word tokens** via HarfBuzz:
+### Running Hebrew Text (Held-Out & Out-of-Domain)
 
 | Metric | Result |
 |---|---|
-| Hebrew word forms covered | **900,000+** (83,000+ exact words + 52,000+ root stems + 3-pass GSUB prefix peeling) |
-| Context-sensitive homograph rules | **2,900+** multi-word `ChainContextSubst` rules (`ספר × 4`, `מדבר × 2`, `בירה × 2`, `את × 2`, `אוכל × 3`, `בית` constructs, numbers 11-19, gender agreement) |
-| Held-out unseen token coverage | **99.6%** |
-| Per-letter vowel accuracy | **99.1%** (96.9% full-word) |
+| Hebrew word forms covered | **900,000+** (83,785 exact words + 52,748 root stems + 3-pass GSUB prefix peeling, incl. prefixed geresh & acronym stems) |
+| Context-sensitive homograph & gender rules | **4,094** multi-word `ChainContextSubst` rules (`ספר × 4`, `מדבר × 2`, `בירה × 2`, `את × 2`, `אוכל × 3`, `בית` constructs, numbers 11–19, comma-tolerant 2nd-person gender, trailing geresh) |
+| Held-out running text (25,006 unseen Phonikud tokens) | **99.6%** coverage · **99.0%** per-letter vowel accuracy (**96.9%** full-word) |
+| Out-of-domain 6-genre Wikipedia vs. Dicta (11,488 tokens) | **92.6%–95.4%** full-word · **97.7%–98.8%** per-letter vowel accuracy |
 | Existing Unicode nikud conversion | **99.4%** per-letter vowel accuracy on 10,000+ standard pointed words (0 raw mark leaks; smart kamatz katan, shva na/nach, silent grey letters, furtive patach, clean fade to `HELP 0`) |
 | Horizontal layout shift (`HELP` 0 → 100) | **0 UPM / 0 px** across Sans and Book Serif |
-| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **757 KB** (`KolOtSans.woff2`), **788 KB** (`KolOtSerif.woff2`) |
+| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **767 KB** (`KolOtSans.woff2`), **798 KB** (`KolOtSerif.woff2`) |
+
+### Hard Spoken Hebrew — [MILIM-Bench](https://huggingface.co/datasets/renikud/MILIM-Bench) (1,653 Strictly Held-Out Cases)
+
+Special thanks to **[Prof. Morris Alper](https://morrisalp.github.io/)** (co-author of [ReNikud](https://github.com/renikud/renikud) & MILIM-Bench) for [his post on X](https://x.com/MorrisAlper/status/2138396764667363592) that led us to add MILIM-Bench to our evaluation suite and fix systemic compiler & lexicon gaps in **v2.5.5** (strictly held-out, zero benchmark data in the lexicon):
+
+> ״עבודה יפה! אבל איך חישבתם 99.1% דיוק? יש לנו בנצ'מרק לפונמות בעברית - MILIM-bench (מתוך המאמר שלנו renikud). לרוב הדיוק של מודלים נמוך יותר כשבודקים אותם על מילים קשות.״
+> — [Prof. Morris Alper](https://morrisalp.github.io/) ([original post on X](https://x.com/MorrisAlper/status/2138396764667363592))
+
+Evaluated via pure HarfBuzz shaping → IPA across all 1,653 MILIM-Bench items (11 hard spoken-Hebrew categories):
+
+| MILIM-Bench Metric / Category | **Kol-Ot v2.5.5** *(767 KB OpenType font, 0 JS/ML)* | v2.5.4 → v2.5.5 | Phonikud *(Neural)* | ReNikud *(Neural)* |
+|---|---:|---:|---:|---:|
+| **Overall `1-CER`** | **85.3%** | +1.4% *(from 83.9%)* | 89.7% | 92.2% |
+| **Overall `1-WER` / Exact** | **59.9% / 37.0%** | +2.7% / +4.6% | 65.3% / 43.3% | 73.6% / 54.5% |
+| Natural speech (`ilspeech-v2`, `1-CER`) | **93.7%** | `79.0%` 1-WER | 96.0% | 97.4% |
+| Penultimate stress (`מלעיל`, Exact) | **72.7%** *(92.6% 1-CER)* | +2.0% | 63.3% | 81.3% |
+| Foreign loanwords (`foreign`, Exact) | **46.0%** *(82.2% 1-CER)* | +2.7% | 39.3% | 56.0% |
+| Acronyms (`acronyms`, Exact) | **27.3%** *(63.7% 1-CER)* | **4×** *(from 6.7%)* | 36.0% | 3.3% |
+| Rare phonemes (`ג׳/ז׳/צ׳`, Exact) | **24.0%** *(63.7% 1-CER)* | **6×** *(from 4.0%)* | 18.0% | 27.3% |
+
+**What changed in v2.5.5 (+9 KB WOFF2):** Fixed GSUB prefix-peeling lookahead before geresh/gershayim (`הג'ינס`, `בצ'אט`, `הז'אנר`, `לח"כ`), unblocked geresh/acronym extraction in disjoint Hebrew Wikipedia enrichment + automatic final/non-final acronym pairing (`שב״כ`/`שב״ך`, `מע״מ`/`מע״ם`) and fixed `דו״ח`/`שב״כ`, added comma-tolerant (`U+002C`) 2nd-person gender rules and trailing-geresh disambiguation (`בז'` vs `בז`), and added deterministic penultimate-stress rules for dual `-ַיִם`, segolates, and `-aCaT` (upgrading 986 existing words & 716 stems). Remaining gaps on long-range gender agreement (28.5%) and complex homographs (32.5%) reflect the structural boundary of a pure OpenType font with a local 1–2 word window.
 
 ---
 
@@ -61,14 +82,14 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
   font-family: "Kol-Ot Sans";
   src: url("fonts/KolOtSans.woff2") format("woff2");
   font-weight: 100 900;
-  unicode-range: U+0590-05FF, U+0020, U+0022, U+0027;
+  unicode-range: U+0590-05FF, U+0020, U+0022, U+0027, U+002C;
   font-display: swap;
 }
 @font-face {
   font-family: "Kol-Ot Serif";
   src: url("fonts/KolOtSerif.woff2") format("woff2");
   font-weight: 100 900;
-  unicode-range: U+0590-05FF, U+0020, U+0022, U+0027;
+  unicode-range: U+0590-05FF, U+0020, U+0022, U+0027, U+002C;
   font-display: swap;
 }
 
@@ -111,6 +132,7 @@ Contact **`hello@kol-ot.org`** for commercial licensing, SDK access, and custom 
 - **Community Font Binaries (`KolOtSans`, `KolOtSerif`):** Licensed under the [SIL Open Font License 1.1](OFL.txt) with Reserved Font Names **`Kol-Ot`** and **`קול-אות`**, as derived from **Heebo** (Oded Ezer / Google Fonts, SIL OFL 1.1) and **Frank Ruhl Libre** (Yanek Iontef / Google Fonts, SIL OFL 1.1).
 - **Kol-Ot Engine, Extension, Brand & Commercial Licensing:** The OpenType compiler engine, curated homograph context rules, Chrome/Firefox extension source, website, and `Kol-Ot` brand/logo are **All Rights Reserved** (extension is free for personal use; commercial redistribution, institutional deployment, and custom brand-font builds require a license from `hello@kol-ot.org`).
 - **Hebrew Vocalization Data:** Derived from **Phonikud** (MIT License).
+- **Hard Spoken-Hebrew Benchmark:** Evaluated held-out on **[MILIM-Bench](https://huggingface.co/datasets/renikud/MILIM-Bench)** ([ReNikud](https://github.com/renikud/renikud), MIT License) with thanks to **[Prof. Morris Alper](https://morrisalp.github.io/)**.
 - **Inspiration:** Inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan.
 - **Author:** Made with ♥ in Tel Aviv by [Sagi Kedmi (@SagiKedmi)](https://x.com/SagiKedmi) on X.
 - See [`credits.txt`](credits.txt) for full attribution details.

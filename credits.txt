@@ -39,9 +39,17 @@ Kol-Ot (kol-ot.org) is created by Sagi Kedmi (https://x.com/SagiKedmi).
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
-3. Inspiration
-   Inspired by Say Sans by Adam Miribyan (https://adam.am/saysans/) and the
-   community discussion on Hacker News (#51028540).
+3. Inspiration & Evaluation Benchmarks
+   - Inspired by Say Sans by Adam Miribyan (https://adam.am/saysans/) and the
+     community discussion on Hacker News (#51028540).
+   - Hard spoken-Hebrew evaluation benchmark: MILIM-Bench (MIT License, from
+     "ReNikud: Audio-Supervised Hebrew Grapheme-to-Phoneme Conversion" by
+     Maxim Melichov, Yakov Kolani, and Prof. Morris Alper):
+     https://huggingface.co/datasets/renikud/MILIM-Bench
+     https://github.com/renikud/renikud
+     Special thanks to Prof. Morris Alper (https://morrisalp.github.io/) for
+     his feedback on X (https://x.com/MorrisAlper/status/2138396764667363592)
+     that prompted the MILIM-Bench integration and v2.5.5 compiler upgrades.
 
 4. Proprietary Components & Trademarks
    - The Kol-Ot compiler toolchain, curated context rules, browser extension
