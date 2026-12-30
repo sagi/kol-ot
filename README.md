@@ -8,7 +8,7 @@
 
 https://github.com/user-attachments/assets/9554c4b0-7af3-45d5-8e69-e75d73ef0127
 
-Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension**, inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text, using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
+Kol-Ot is a free and open-source Modern Hebrew dual-axis variable color font family (**Kol-Ot Sans** & **Kol-Ot Serif**, continuous `wght` 100–900 + `HELP` 0–100) paired with an offline **Chrome & Firefox extension**, inspired by [Say Sans](https://adam.am/saysans/) by Adam Miribyan. It reveals Modern Israeli Hebrew vowels, dagesh (`בּ כּ פּ`), sin (`שׂ`), silent letters, and word stress (`מלעיל / מלרע`) directly on plain, unpointed Hebrew text — and automatically converts words that already carry traditional Unicode nikud directly into Kol-Ot's 5 spoken forms without overriding author intent — using pure OpenType `GSUB` + `GPOS` + `COLR v0` + `fvar`, with **zero JavaScript**, **zero server calls**, and **0 px horizontal layout shift**.
 
 Live demo & downloads: **https://kol-ot.org/** ([English](https://kol-ot.org/en/)) · Updates on X: **[@SagiKedmi](https://x.com/SagiKedmi)**
 
@@ -24,8 +24,9 @@ Verified against **25,006 strictly unseen held-out Hebrew word tokens** via Harf
 | Context-sensitive homograph rules | **2,900+** multi-word `ChainContextSubst` rules (`ספר × 4`, `מדבר × 2`, `בירה × 2`, `את × 2`, `אוכל × 3`, `בית` constructs, numbers 11-19, gender agreement) |
 | Held-out unseen token coverage | **99.6%** |
 | Per-letter vowel accuracy | **99.1%** (96.9% full-word) |
+| Existing Unicode nikud conversion | **99.4%** per-letter vowel accuracy on 10,000+ standard pointed words (0 raw mark leaks; smart kamatz katan, shva na/nach, silent grey letters, furtive patach, clean fade to `HELP 0`) |
 | Horizontal layout shift (`HELP` 0 → 100) | **0 UPM / 0 px** across Sans and Book Serif |
-| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **753 KB** (`KolOtSans.woff2`), **785 KB** (`KolOtSerif.woff2`) |
+| Webfont size (WOFF2, dual-axis `wght` + `HELP`) | **757 KB** (`KolOtSans.woff2`), **788 KB** (`KolOtSerif.woff2`) |
 
 ---
 
